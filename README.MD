@@ -26,7 +26,7 @@ git clone https://github.com/oehTGabriel/cadastro-alunos-aula4
 
 3. Executar a classe
 
-AlunosApplication.java
+CadastroAlunosApplication.java
 
 4. Acessar no navegador
 
