@@ -20,7 +20,7 @@ Projeto desenvolvido com Spring Boot e Thymeleaf para realizar operações CRUD 
 
 1. Clonar o repositório
 
-git clone https://github.com/seuusuario/alunos-crud
+git clone https://github.com/oehTGabriel/cadastro-alunos-aula4
 
 2. Abrir o projeto em uma IDE (IntelliJ ou VSCode)
 
